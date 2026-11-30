@@ -1,0 +1,18 @@
+[
+  {
+    "request_id": "litellm-demo-1",
+    "model": "anthropic/claude-sonnet-5.5",
+    "prompt_tokens": 11000,
+    "completion_tokens": 700,
+    "cache_read_input_tokens": 2000,
+    "startTime": "2026-11-18T18:04:00Z",
+    "user": "Support",
+    "metadata": {
+      "workflow_id": "wf_support",
+      "workflow_name": "Support deflection",
+      "task_id": "litellm-task-1",
+      "step": "answer",
+      "team": "Support"
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "resourceSpans": [
+    {
+      "scopeSpans": [
+        {
+          "spans": [
+            {
+              "traceId": "abc123",
+              "spanId": "span-otel-1",
+              "name": "extract",
+              "startTimeUnixNano": "1764000000000000000",
+              "attributes": [
+                { "key": "gen_ai.request.model", "value": { "stringValue": "claude-haiku-5.5" } },
+                { "key": "gen_ai.usage.input_tokens", "value": { "intValue": 6400 } },
+                { "key": "gen_ai.usage.output_tokens", "value": { "intValue": 280 } },
+                { "key": "gen_ai.usage.cache_read_input_tokens", "value": { "intValue": 4100 } },
+                { "key": "workflow_id", "value": { "stringValue": "wf_policy_extract" } },
+                { "key": "task_id", "value": { "stringValue": "otel-task-1" } },
+                { "key": "step", "value": { "stringValue": "extract" } },
+                { "key": "team", "value": { "stringValue": "Policy" } }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

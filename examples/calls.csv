@@ -1,0 +1,4 @@
+workflow_id,workflow_name,task_id,step,team,model,input_tokens,cached_tokens,output_tokens,timestamp
+wf_policy_extract,Policy obligation extraction,demo-1,extract,Policy,claude-haiku-5.5,9000,7200,420,2026-11-20T15:00:00Z
+wf_support,Support deflection,demo-2,answer,Support,claude-sonnet-5.5,14000,1800,640,2026-11-21T15:00:00Z
+wf_research,Policy research desk,demo-3,synthesize,Policy,claude-opus-5.5,22000,4000,1600,2026-11-22T15:00:00Z
